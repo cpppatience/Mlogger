@@ -1,0 +1,10 @@
+^D:\TEST_DEMO\HELLO_WORLD\BUILD\CMAKEFILES\58BB3D21C295DACA115BAD7C05F103DA\GENERATE.STAMP.RULE
+setlocal
+D:\software\cmake\bin\cmake.exe -SD:/test_demo/hello_world -BD:/test_demo/hello_world/build --check-stamp-list CMakeFiles/generate.stamp.list --vs-solution-file D:/test_demo/hello_world/build/HelloWorld.sln
+if %errorlevel% neq 0 goto :cmEnd
+:cmEnd
+endlocal & call :cmErrorLevel %errorlevel% & goto :cmDone
+:cmErrorLevel
+exit /b %1
+:cmDone
+if %errorlevel% neq 0 goto :VCEnd
